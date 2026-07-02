@@ -168,7 +168,7 @@ Prompt-Engineering/
 ## 👤 Author
 
 **Peter Rowland Ukotije-Ikwut, PhD (CEnv, MIEnvSc)**
-Doctoral Researcher | Environmental Scientist | AI & Data Practitioner | NEBOSH Certified
+Researcher | Environmental Scientist | AI & Data Practitioner | NEBOSH Certified
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/peter-rowland-ukotije-ikwut-ph-d-cenv-mienvsc-84241368)
 [![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github)](https://github.com/IkwutPeter)
